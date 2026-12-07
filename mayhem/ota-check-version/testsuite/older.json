@@ -1,0 +1,1 @@
+{"mqtt":{"endpoint":"mqtt.example.com:8883","keepalive":60},"firmware":{"version":"1.9.x","url":""}}

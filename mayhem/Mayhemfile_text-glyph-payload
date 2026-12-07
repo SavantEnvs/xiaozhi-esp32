@@ -1,0 +1,9 @@
+project: savantenvs/xiaozhi-esp32
+target: text-glyph-payload
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/text-glyph-payload/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_text_glyph_payload
+    libfuzzer: true
+    timeout: 5

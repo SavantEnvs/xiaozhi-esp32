@@ -1,0 +1,9 @@
+project: savantenvs/xiaozhi-esp32
+target: mcp-server
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mcp-server/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_mcp_server
+    libfuzzer: true
+    timeout: 5

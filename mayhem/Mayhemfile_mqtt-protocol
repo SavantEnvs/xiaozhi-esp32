@@ -1,0 +1,9 @@
+project: savantenvs/xiaozhi-esp32
+target: mqtt-protocol
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mqtt-protocol/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_mqtt_protocol
+    libfuzzer: true
+    timeout: 5

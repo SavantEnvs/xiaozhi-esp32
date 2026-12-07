@@ -1,0 +1,9 @@
+project: savantenvs/xiaozhi-esp32
+target: ota-check-version
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ota-check-version/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_ota_check_version
+    libfuzzer: true
+    timeout: 5
