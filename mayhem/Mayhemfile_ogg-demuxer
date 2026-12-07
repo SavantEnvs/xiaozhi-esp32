@@ -1,0 +1,9 @@
+project: savantenvs/xiaozhi-esp32
+target: ogg-demuxer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ogg-demuxer/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_ogg_demuxer
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,9 @@
+project: savantenvs/xiaozhi-esp32
+target: websocket-protocol
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/websocket-protocol/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_websocket_protocol
+    libfuzzer: true
+    timeout: 5

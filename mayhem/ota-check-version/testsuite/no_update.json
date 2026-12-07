@@ -1,0 +1,1 @@
+{"websocket":{"url":"wss://example.com/ws/","token":"abc"},"server_time":{"timestamp":1765170000123},"firmware":{"version":"2.0.5.1","url":"http://ota.example.com/fw.bin","force":1}}
